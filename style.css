@@ -24,20 +24,6 @@ header p {
   margin: 5px 0 15px 0;
 }
 
-nav a {
-  display: inline-block;
-  background-color: rgb(139, 139, 139); 
-  color: black;
-  text-decoration: none;
-  padding: 8px 16px;
-  margin: 3px;
-  border: 3px solid #333333;            
-}
-
-nav a:hover {
-  background-color: #ffe35c;            
-}
-
 main {
   max-width: 800px;
   margin: 20px auto;
